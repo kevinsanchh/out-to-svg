@@ -4,18 +4,66 @@ import argparse
 from pathlib import Path
 import sys
 
+from . import __version__
 from .capture import capture_command
 from .render import RenderOptions, render_svg, write_png
+
+
+HELP_TEXT = """Usage: ots [OPTIONS] COMMAND...
+
+  Output to SVG - run a terminal command and save its colored output
+  as SVG or PNG.
+
+Arguments:
+  COMMAND                       Command and arguments to capture.
+
+Options:
+  -o, --output [PATH]           Output file path. Defaults to
+                                terminal-output.svg or terminal-output.png.
+  -f, --format [svg|png]        Output format. Inferred from --output
+                                extension when possible.
+  --width [INTEGER]             Output width in pixels. Height is calculated
+                                automatically unless --height is also set.
+  --height [INTEGER]            Output height in pixels. Requires --width.
+  --font-size [INTEGER]         Terminal font size in pixels (default: 16).
+  --font-family [TEXT]          CSS font-family value for SVG text.
+  --cols [INTEGER]              Pseudo-terminal column width for the captured
+                                command. Defaults from --width or 160 columns.
+  --theme [dark|light]          SVG color theme (default: dark).
+  --window                      Render with terminal-style window chrome and
+                                background.
+  -V, --version                 Show the ots version and exit.
+  --help                        Show this message and exit.
+
+Examples:
+  ots npx --yes oh-my-logo saw dawn --filled
+  ots --width 900 --output logo.svg npx --yes oh-my-logo 'BPay Tsearch' dawn --filled
+  ots --format png --width 900 --output logo.png npx --yes oh-my-logo saw dawn --filled
+  ots --help
+"""
+
+
+class OtsArgumentParser(argparse.ArgumentParser):
+    def format_help(self) -> str:
+        return HELP_TEXT
+
+    def error(self, message: str) -> None:
+        self.print_usage(sys.stderr)
+        self.exit(2, f"ots: error: {message}\n")
 
 
 def main(argv: list[str] | None = None) -> int:
     parser = _build_parser()
     args = parser.parse_args(argv)
+    if args.version:
+        print(f"ots {__version__}")
+        return 0
     command = list(args.command)
     if command and command[0] == "--":
         command = command[1:]
     if not command:
-        parser.error("missing command to capture")
+        parser.print_help()
+        return 0
     if args.height and not args.width:
         parser.error("--height requires --width")
 
@@ -56,10 +104,12 @@ def main(argv: list[str] | None = None) -> int:
 
 
 def _build_parser() -> argparse.ArgumentParser:
-    parser = argparse.ArgumentParser(
+    parser = OtsArgumentParser(
         prog="ots",
-        description="Run a terminal command and save its colored output as SVG or PNG.",
+        add_help=False,
     )
+    parser.add_argument("--help", action="help")
+    parser.add_argument("-V", "--version", action="store_true")
     parser.add_argument(
         "-o",
         "--output",
