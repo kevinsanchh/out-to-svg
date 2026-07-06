@@ -26,7 +26,8 @@ positional argument is treated as the command to run.
 ## Options
 
 - `--output`, `-o`: output path. Defaults to `terminal-output.svg` or
-  `terminal-output.png` in the current directory.
+  `terminal-output.png` in the current directory. Existing files are not
+  overwritten; `ots` saves the next available name like `terminal-output (1).svg`.
 - `--format`, `-f`: `svg` or `png`. Inferred from `--output` when possible.
 - `--width`: set SVG width. Height is calculated automatically unless
   `--height` is also set.

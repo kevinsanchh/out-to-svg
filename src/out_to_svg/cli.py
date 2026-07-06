@@ -20,6 +20,7 @@ Arguments:
 Options:
   -o, --output [PATH]           Output file path. Defaults to
                                 terminal-output.svg or terminal-output.png.
+                                Existing files get a " (1)" suffix.
   -f, --format [svg|png]        Output format. Inferred from --output
                                 extension when possible.
   --width [INTEGER]             Output width in pixels. Height is calculated
@@ -67,8 +68,9 @@ def main(argv: list[str] | None = None) -> int:
     if args.height and not args.width:
         parser.error("--height requires --width")
 
-    output_path = _output_path(args.output, args.format)
-    output_format = _output_format(args.format, output_path)
+    requested_output_path = _output_path(args.output, args.format)
+    output_format = _output_format(args.format, requested_output_path)
+    output_path = _available_path(requested_output_path)
 
     try:
         capture = capture_command(
@@ -181,6 +183,20 @@ def _output_path(output: Path | None, output_format: str | None) -> Path:
         return output
     suffix = output_format or "svg"
     return Path.cwd() / f"terminal-output.{suffix}"
+
+
+def _available_path(path: Path) -> Path:
+    if not path.exists():
+        return path
+    directory = path.parent
+    stem = path.stem
+    suffix = path.suffix
+    index = 1
+    while True:
+        candidate = directory / f"{stem} ({index}){suffix}"
+        if not candidate.exists():
+            return candidate
+        index += 1
 
 
 def _output_format(output_format: str | None, output_path: Path) -> str:
