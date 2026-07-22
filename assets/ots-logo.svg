@@ -1,0 +1,184 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="288" height="132" viewBox="0 0 288 132" role="img">
+<defs>
+<style>
+text { dominant-baseline: text-before-edge; white-space: pre; }
+.cell { shape-rendering: crispEdges; stroke: none; }
+</style>
+</defs>
+<g transform="translate(0.00 0.00) scale(1.00000)">
+<text x="0.00" y="0.00" fill="#ff9a9e" font-size="16" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace"> </text>
+<text x="9.92" y="0.00" fill="#ff9ca1" font-size="16" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace"> </text>
+<rect class="cell" x="19.49" y="-0.35" width="10.62" height="22.70" fill="#ff9ea4" shape-rendering="crispEdges"/>
+<rect class="cell" x="29.41" y="-0.35" width="10.62" height="22.70" fill="#ffa0a7" shape-rendering="crispEdges"/>
+<rect class="cell" x="39.33" y="-0.35" width="10.62" height="22.70" fill="#ffa2aa" shape-rendering="crispEdges"/>
+<rect class="cell" x="49.25" y="-0.35" width="10.62" height="22.70" fill="#ffa3ac" shape-rendering="crispEdges"/>
+<rect class="cell" x="59.17" y="-0.35" width="10.62" height="22.70" fill="#ffa5af" shape-rendering="crispEdges"/>
+<rect class="cell" x="69.09" y="-0.35" width="10.62" height="22.70" fill="#ffa7b2" shape-rendering="crispEdges"/>
+<text x="79.36" y="0.00" fill="#ffa9b5" font-size="16" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace">╗</text>
+<text x="89.28" y="0.00" fill="#ffabb8" font-size="16" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace"> </text>
+<text x="99.20" y="0.00" fill="#ffadbb" font-size="16" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace"> </text>
+<rect class="cell" x="108.77" y="-0.35" width="10.62" height="22.70" fill="#ffafbe" shape-rendering="crispEdges"/>
+<rect class="cell" x="118.69" y="-0.35" width="10.62" height="22.70" fill="#ffb1c1" shape-rendering="crispEdges"/>
+<rect class="cell" x="128.61" y="-0.35" width="10.62" height="22.70" fill="#ffb3c4" shape-rendering="crispEdges"/>
+<rect class="cell" x="138.53" y="-0.35" width="10.62" height="22.70" fill="#ffb5c7" shape-rendering="crispEdges"/>
+<rect class="cell" x="148.45" y="-0.35" width="10.62" height="22.70" fill="#feb6c9" shape-rendering="crispEdges"/>
+<rect class="cell" x="158.37" y="-0.35" width="10.62" height="22.70" fill="#feb8cc" shape-rendering="crispEdges"/>
+<rect class="cell" x="168.29" y="-0.35" width="10.62" height="22.70" fill="#febacf" shape-rendering="crispEdges"/>
+<rect class="cell" x="178.21" y="-0.35" width="10.62" height="22.70" fill="#febcd2" shape-rendering="crispEdges"/>
+<text x="188.48" y="0.00" fill="#febed5" font-size="16" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace">╗</text>
+<text x="198.40" y="0.00" fill="#fec0d8" font-size="16" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace"> </text>
+<rect class="cell" x="207.97" y="-0.35" width="10.62" height="22.70" fill="#fec2db" shape-rendering="crispEdges"/>
+<rect class="cell" x="217.89" y="-0.35" width="10.62" height="22.70" fill="#fec4de" shape-rendering="crispEdges"/>
+<rect class="cell" x="227.81" y="-0.35" width="10.62" height="22.70" fill="#fec6e1" shape-rendering="crispEdges"/>
+<rect class="cell" x="237.73" y="-0.35" width="10.62" height="22.70" fill="#fec7e3" shape-rendering="crispEdges"/>
+<rect class="cell" x="247.65" y="-0.35" width="10.62" height="22.70" fill="#fec9e6" shape-rendering="crispEdges"/>
+<rect class="cell" x="257.57" y="-0.35" width="10.62" height="22.70" fill="#fecbe9" shape-rendering="crispEdges"/>
+<rect class="cell" x="267.49" y="-0.35" width="10.62" height="22.70" fill="#fecdec" shape-rendering="crispEdges"/>
+<text x="277.76" y="0.00" fill="#fecfef" font-size="16" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace">╗</text>
+<text x="0.00" y="22.00" fill="#ff9a9e" font-size="16" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace"> </text>
+<rect class="cell" x="9.57" y="21.65" width="10.62" height="22.70" fill="#ff9ca1" shape-rendering="crispEdges"/>
+<rect class="cell" x="19.49" y="21.65" width="10.62" height="22.70" fill="#ff9ea4" shape-rendering="crispEdges"/>
+<text x="29.76" y="22.00" fill="#ffa0a7" font-size="16" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace">╔</text>
+<text x="39.68" y="22.00" fill="#ffa2aa" font-size="16" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace">═</text>
+<text x="49.60" y="22.00" fill="#ffa3ac" font-size="16" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace">═</text>
+<text x="59.52" y="22.00" fill="#ffa5af" font-size="16" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace">═</text>
+<rect class="cell" x="69.09" y="21.65" width="10.62" height="22.70" fill="#ffa7b2" shape-rendering="crispEdges"/>
+<rect class="cell" x="79.01" y="21.65" width="10.62" height="22.70" fill="#ffa9b5" shape-rendering="crispEdges"/>
+<text x="89.28" y="22.00" fill="#ffabb8" font-size="16" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace">╗</text>
+<text x="99.20" y="22.00" fill="#ffadbb" font-size="16" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace"> </text>
+<text x="109.12" y="22.00" fill="#ffafbe" font-size="16" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace">╚</text>
+<text x="119.04" y="22.00" fill="#ffb1c1" font-size="16" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace">═</text>
+<text x="128.96" y="22.00" fill="#ffb3c4" font-size="16" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace">═</text>
+<rect class="cell" x="138.53" y="21.65" width="10.62" height="22.70" fill="#ffb5c7" shape-rendering="crispEdges"/>
+<rect class="cell" x="148.45" y="21.65" width="10.62" height="22.70" fill="#feb6c9" shape-rendering="crispEdges"/>
+<text x="158.72" y="22.00" fill="#feb8cc" font-size="16" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace">╔</text>
+<text x="168.64" y="22.00" fill="#febacf" font-size="16" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace">═</text>
+<text x="178.56" y="22.00" fill="#febcd2" font-size="16" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace">═</text>
+<text x="188.48" y="22.00" fill="#febed5" font-size="16" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace">╝</text>
+<text x="198.40" y="22.00" fill="#fec0d8" font-size="16" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace"> </text>
+<rect class="cell" x="207.97" y="21.65" width="10.62" height="22.70" fill="#fec2db" shape-rendering="crispEdges"/>
+<rect class="cell" x="217.89" y="21.65" width="10.62" height="22.70" fill="#fec4de" shape-rendering="crispEdges"/>
+<text x="228.16" y="22.00" fill="#fec6e1" font-size="16" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace">╔</text>
+<text x="238.08" y="22.00" fill="#fec7e3" font-size="16" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace">═</text>
+<text x="248.00" y="22.00" fill="#fec9e6" font-size="16" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace">═</text>
+<text x="257.92" y="22.00" fill="#fecbe9" font-size="16" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace">═</text>
+<text x="267.84" y="22.00" fill="#fecdec" font-size="16" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace">═</text>
+<text x="277.76" y="22.00" fill="#fecfef" font-size="16" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace">╝</text>
+<text x="0.00" y="44.00" fill="#ff9a9e" font-size="16" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace"> </text>
+<rect class="cell" x="9.57" y="43.65" width="10.62" height="22.70" fill="#ff9ca1" shape-rendering="crispEdges"/>
+<rect class="cell" x="19.49" y="43.65" width="10.62" height="22.70" fill="#ff9ea4" shape-rendering="crispEdges"/>
+<text x="29.76" y="44.00" fill="#ffa0a7" font-size="16" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace">║</text>
+<text x="39.68" y="44.00" fill="#ffa2aa" font-size="16" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace"> </text>
+<text x="49.60" y="44.00" fill="#ffa3ac" font-size="16" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace"> </text>
+<text x="59.52" y="44.00" fill="#ffa5af" font-size="16" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace"> </text>
+<rect class="cell" x="69.09" y="43.65" width="10.62" height="22.70" fill="#ffa7b2" shape-rendering="crispEdges"/>
+<rect class="cell" x="79.01" y="43.65" width="10.62" height="22.70" fill="#ffa9b5" shape-rendering="crispEdges"/>
+<text x="89.28" y="44.00" fill="#ffabb8" font-size="16" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace">║</text>
+<text x="99.20" y="44.00" fill="#ffadbb" font-size="16" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace"> </text>
+<text x="109.12" y="44.00" fill="#ffafbe" font-size="16" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace"> </text>
+<text x="119.04" y="44.00" fill="#ffb1c1" font-size="16" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace"> </text>
+<text x="128.96" y="44.00" fill="#ffb3c4" font-size="16" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace"> </text>
+<rect class="cell" x="138.53" y="43.65" width="10.62" height="22.70" fill="#ffb5c7" shape-rendering="crispEdges"/>
+<rect class="cell" x="148.45" y="43.65" width="10.62" height="22.70" fill="#feb6c9" shape-rendering="crispEdges"/>
+<text x="158.72" y="44.00" fill="#feb8cc" font-size="16" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace">║</text>
+<text x="168.64" y="44.00" fill="#febacf" font-size="16" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace"> </text>
+<text x="178.56" y="44.00" fill="#febcd2" font-size="16" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace"> </text>
+<text x="188.48" y="44.00" fill="#febed5" font-size="16" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace"> </text>
+<text x="198.40" y="44.00" fill="#fec0d8" font-size="16" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace"> </text>
+<rect class="cell" x="207.97" y="43.65" width="10.62" height="22.70" fill="#fec2db" shape-rendering="crispEdges"/>
+<rect class="cell" x="217.89" y="43.65" width="10.62" height="22.70" fill="#fec4de" shape-rendering="crispEdges"/>
+<rect class="cell" x="227.81" y="43.65" width="10.62" height="22.70" fill="#fec6e1" shape-rendering="crispEdges"/>
+<rect class="cell" x="237.73" y="43.65" width="10.62" height="22.70" fill="#fec7e3" shape-rendering="crispEdges"/>
+<rect class="cell" x="247.65" y="43.65" width="10.62" height="22.70" fill="#fec9e6" shape-rendering="crispEdges"/>
+<rect class="cell" x="257.57" y="43.65" width="10.62" height="22.70" fill="#fecbe9" shape-rendering="crispEdges"/>
+<rect class="cell" x="267.49" y="43.65" width="10.62" height="22.70" fill="#fecdec" shape-rendering="crispEdges"/>
+<text x="277.76" y="44.00" fill="#fecfef" font-size="16" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace">╗</text>
+<text x="0.00" y="66.00" fill="#ff9a9e" font-size="16" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace"> </text>
+<rect class="cell" x="9.57" y="65.65" width="10.62" height="22.70" fill="#ff9ca1" shape-rendering="crispEdges"/>
+<rect class="cell" x="19.49" y="65.65" width="10.62" height="22.70" fill="#ff9ea4" shape-rendering="crispEdges"/>
+<text x="29.76" y="66.00" fill="#ffa0a7" font-size="16" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace">║</text>
+<text x="39.68" y="66.00" fill="#ffa2aa" font-size="16" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace"> </text>
+<text x="49.60" y="66.00" fill="#ffa3ac" font-size="16" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace"> </text>
+<text x="59.52" y="66.00" fill="#ffa5af" font-size="16" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace"> </text>
+<rect class="cell" x="69.09" y="65.65" width="10.62" height="22.70" fill="#ffa7b2" shape-rendering="crispEdges"/>
+<rect class="cell" x="79.01" y="65.65" width="10.62" height="22.70" fill="#ffa9b5" shape-rendering="crispEdges"/>
+<text x="89.28" y="66.00" fill="#ffabb8" font-size="16" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace">║</text>
+<text x="99.20" y="66.00" fill="#ffadbb" font-size="16" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace"> </text>
+<text x="109.12" y="66.00" fill="#ffafbe" font-size="16" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace"> </text>
+<text x="119.04" y="66.00" fill="#ffb1c1" font-size="16" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace"> </text>
+<text x="128.96" y="66.00" fill="#ffb3c4" font-size="16" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace"> </text>
+<rect class="cell" x="138.53" y="65.65" width="10.62" height="22.70" fill="#ffb5c7" shape-rendering="crispEdges"/>
+<rect class="cell" x="148.45" y="65.65" width="10.62" height="22.70" fill="#feb6c9" shape-rendering="crispEdges"/>
+<text x="158.72" y="66.00" fill="#feb8cc" font-size="16" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace">║</text>
+<text x="168.64" y="66.00" fill="#febacf" font-size="16" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace"> </text>
+<text x="178.56" y="66.00" fill="#febcd2" font-size="16" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace"> </text>
+<text x="188.48" y="66.00" fill="#febed5" font-size="16" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace"> </text>
+<text x="198.40" y="66.00" fill="#fec0d8" font-size="16" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace"> </text>
+<text x="208.32" y="66.00" fill="#fec2db" font-size="16" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace">╚</text>
+<text x="218.24" y="66.00" fill="#fec4de" font-size="16" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace">═</text>
+<text x="228.16" y="66.00" fill="#fec6e1" font-size="16" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace">═</text>
+<text x="238.08" y="66.00" fill="#fec7e3" font-size="16" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace">═</text>
+<text x="248.00" y="66.00" fill="#fec9e6" font-size="16" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace">═</text>
+<rect class="cell" x="257.57" y="65.65" width="10.62" height="22.70" fill="#fecbe9" shape-rendering="crispEdges"/>
+<rect class="cell" x="267.49" y="65.65" width="10.62" height="22.70" fill="#fecdec" shape-rendering="crispEdges"/>
+<text x="277.76" y="66.00" fill="#fecfef" font-size="16" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace">║</text>
+<text x="0.00" y="88.00" fill="#ff9a9e" font-size="16" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace"> </text>
+<text x="9.92" y="88.00" fill="#ff9ca1" font-size="16" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace">╚</text>
+<rect class="cell" x="19.49" y="87.65" width="10.62" height="22.70" fill="#ff9ea4" shape-rendering="crispEdges"/>
+<rect class="cell" x="29.41" y="87.65" width="10.62" height="22.70" fill="#ffa0a7" shape-rendering="crispEdges"/>
+<rect class="cell" x="39.33" y="87.65" width="10.62" height="22.70" fill="#ffa2aa" shape-rendering="crispEdges"/>
+<rect class="cell" x="49.25" y="87.65" width="10.62" height="22.70" fill="#ffa3ac" shape-rendering="crispEdges"/>
+<rect class="cell" x="59.17" y="87.65" width="10.62" height="22.70" fill="#ffa5af" shape-rendering="crispEdges"/>
+<rect class="cell" x="69.09" y="87.65" width="10.62" height="22.70" fill="#ffa7b2" shape-rendering="crispEdges"/>
+<text x="79.36" y="88.00" fill="#ffa9b5" font-size="16" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace">╔</text>
+<text x="89.28" y="88.00" fill="#ffabb8" font-size="16" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace">╝</text>
+<text x="99.20" y="88.00" fill="#ffadbb" font-size="16" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace"> </text>
+<text x="109.12" y="88.00" fill="#ffafbe" font-size="16" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace"> </text>
+<text x="119.04" y="88.00" fill="#ffb1c1" font-size="16" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace"> </text>
+<text x="128.96" y="88.00" fill="#ffb3c4" font-size="16" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace"> </text>
+<rect class="cell" x="138.53" y="87.65" width="10.62" height="22.70" fill="#ffb5c7" shape-rendering="crispEdges"/>
+<rect class="cell" x="148.45" y="87.65" width="10.62" height="22.70" fill="#feb6c9" shape-rendering="crispEdges"/>
+<text x="158.72" y="88.00" fill="#feb8cc" font-size="16" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace">║</text>
+<text x="168.64" y="88.00" fill="#febacf" font-size="16" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace"> </text>
+<text x="178.56" y="88.00" fill="#febcd2" font-size="16" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace"> </text>
+<text x="188.48" y="88.00" fill="#febed5" font-size="16" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace"> </text>
+<text x="198.40" y="88.00" fill="#fec0d8" font-size="16" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace"> </text>
+<rect class="cell" x="207.97" y="87.65" width="10.62" height="22.70" fill="#fec2db" shape-rendering="crispEdges"/>
+<rect class="cell" x="217.89" y="87.65" width="10.62" height="22.70" fill="#fec4de" shape-rendering="crispEdges"/>
+<rect class="cell" x="227.81" y="87.65" width="10.62" height="22.70" fill="#fec6e1" shape-rendering="crispEdges"/>
+<rect class="cell" x="237.73" y="87.65" width="10.62" height="22.70" fill="#fec7e3" shape-rendering="crispEdges"/>
+<rect class="cell" x="247.65" y="87.65" width="10.62" height="22.70" fill="#fec9e6" shape-rendering="crispEdges"/>
+<rect class="cell" x="257.57" y="87.65" width="10.62" height="22.70" fill="#fecbe9" shape-rendering="crispEdges"/>
+<rect class="cell" x="267.49" y="87.65" width="10.62" height="22.70" fill="#fecdec" shape-rendering="crispEdges"/>
+<text x="277.76" y="88.00" fill="#fecfef" font-size="16" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace">║</text>
+<text x="0.00" y="110.00" fill="#ff9a9e" font-size="16" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace"> </text>
+<text x="9.92" y="110.00" fill="#ff9ca1" font-size="16" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace"> </text>
+<text x="19.84" y="110.00" fill="#ff9ea4" font-size="16" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace">╚</text>
+<text x="29.76" y="110.00" fill="#ffa0a7" font-size="16" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace">═</text>
+<text x="39.68" y="110.00" fill="#ffa2aa" font-size="16" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace">═</text>
+<text x="49.60" y="110.00" fill="#ffa3ac" font-size="16" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace">═</text>
+<text x="59.52" y="110.00" fill="#ffa5af" font-size="16" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace">═</text>
+<text x="69.44" y="110.00" fill="#ffa7b2" font-size="16" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace">═</text>
+<text x="79.36" y="110.00" fill="#ffa9b5" font-size="16" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace">╝</text>
+<text x="89.28" y="110.00" fill="#ffabb8" font-size="16" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace"> </text>
+<text x="99.20" y="110.00" fill="#ffadbb" font-size="16" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace"> </text>
+<text x="109.12" y="110.00" fill="#ffafbe" font-size="16" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace"> </text>
+<text x="119.04" y="110.00" fill="#ffb1c1" font-size="16" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace"> </text>
+<text x="128.96" y="110.00" fill="#ffb3c4" font-size="16" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace"> </text>
+<text x="138.88" y="110.00" fill="#ffb5c7" font-size="16" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace">╚</text>
+<text x="148.80" y="110.00" fill="#feb6c9" font-size="16" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace">═</text>
+<text x="158.72" y="110.00" fill="#feb8cc" font-size="16" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace">╝</text>
+<text x="168.64" y="110.00" fill="#febacf" font-size="16" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace"> </text>
+<text x="178.56" y="110.00" fill="#febcd2" font-size="16" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace"> </text>
+<text x="188.48" y="110.00" fill="#febed5" font-size="16" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace"> </text>
+<text x="198.40" y="110.00" fill="#fec0d8" font-size="16" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace"> </text>
+<text x="208.32" y="110.00" fill="#fec2db" font-size="16" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace">╚</text>
+<text x="218.24" y="110.00" fill="#fec4de" font-size="16" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace">═</text>
+<text x="228.16" y="110.00" fill="#fec6e1" font-size="16" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace">═</text>
+<text x="238.08" y="110.00" fill="#fec7e3" font-size="16" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace">═</text>
+<text x="248.00" y="110.00" fill="#fec9e6" font-size="16" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace">═</text>
+<text x="257.92" y="110.00" fill="#fecbe9" font-size="16" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace">═</text>
+<text x="267.84" y="110.00" fill="#fecdec" font-size="16" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace">═</text>
+<text x="277.76" y="110.00" fill="#fecfef" font-size="16" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace">╝</text>
+</g>
+</svg>
