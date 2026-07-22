@@ -48,3 +48,7 @@ positional argument is treated as the command to run.
 - `--cols`: pseudo-terminal column width for the captured command.
 - `--theme`: `dark` or `light`.
 - `--window`: render with a terminal-style background and window chrome.
+
+## License
+
+This project is available under the [MIT License](LICENSE).
