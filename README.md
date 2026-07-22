@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/ots-logo.svg" alt="saw" width="280">
+</p>
+
 # out-to-svg
 
 `ots` runs a terminal command, captures its colored output, and writes an SVG.
@@ -26,8 +30,7 @@ positional argument is treated as the command to run.
 ## Options
 
 - `--output`, `-o`: output path. Defaults to `terminal-output.svg` or
-  `terminal-output.png` in the current directory. Existing files are not
-  overwritten; `ots` saves the next available name like `terminal-output (1).svg`.
+  `terminal-output.png` in the current directory.
 - `--format`, `-f`: `svg` or `png`. Inferred from `--output` when possible.
 - `--width`: set SVG width. Height is calculated automatically unless
   `--height` is also set.
