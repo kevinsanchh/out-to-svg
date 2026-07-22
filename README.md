@@ -7,6 +7,14 @@
 `ots` runs a terminal command, captures its colored output, and writes an SVG.
 PNG output is also supported when the optional `png` extra is installed.
 
+Just prepend `ots` to any command to capture its output:
+
+```sh
+ots [COMMAND]
+```
+
+> **Note:** This project was originally built on and for an Apple silicon Mac.
+
 ## Setup
 
 ```sh
