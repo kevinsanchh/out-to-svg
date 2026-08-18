@@ -91,14 +91,15 @@ def render_svg(output: str, options: RenderOptions) -> str:
                     )
                 if char == "█":
                     if text_buffer:
-                        parts.append(
-                            _text_element(
+                        parts.extend(
+                            _text_cells(
                                 "".join(text_buffer),
                                 text_start if text_start is not None else x,
                                 y,
                                 fill,
                                 options,
                                 weight + style + decoration,
+                                char_width,
                             )
                         )
                         text_buffer = []
@@ -112,14 +113,15 @@ def render_svg(output: str, options: RenderOptions) -> str:
                     text_buffer.append(char)
                 x += char_width
             if text_buffer:
-                parts.append(
-                    _text_element(
+                parts.extend(
+                    _text_cells(
                         "".join(text_buffer),
                         text_start if text_start is not None else x,
                         y,
                         fill,
                         options,
                         weight + style + decoration,
+                        char_width,
                     )
                 )
         y += line_height
@@ -251,6 +253,21 @@ def _layout(lines: list[list[Span]], options: RenderOptions) -> dict[str, int | 
     }
 
 
+def _text_cells(
+    text: str,
+    x: float,
+    y: float,
+    fill: str,
+    options: RenderOptions,
+    style_attrs: str,
+    char_width: float,
+) -> list[str]:
+    return [
+        _text_element(char, x + index * char_width, y, fill, options, style_attrs, char_width)
+        for index, char in enumerate(text)
+    ]
+
+
 def _text_element(
     text: str,
     x: float,
@@ -258,10 +275,13 @@ def _text_element(
     fill: str,
     options: RenderOptions,
     style_attrs: str,
+    char_width: float,
 ) -> str:
     return (
         f'<text x="{x:.2f}" y="{y:.2f}" fill="{fill}" '
-        f'font-size="{options.font_size}" font-family="{escape(options.font_family)}"'
+        f'font-size="{options.font_size}" font-family="{escape(options.font_family)}" '
+        f'textLength="{len(text) * char_width:.2f}" '
+        'lengthAdjust="spacingAndGlyphs"'
         f"{style_attrs}>{escape(text)}</text>"
     )
 

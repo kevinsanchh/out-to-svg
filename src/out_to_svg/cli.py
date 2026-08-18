@@ -29,7 +29,7 @@ Options:
   --font-size [INTEGER]         Terminal font size in pixels (default: 16).
   --font-family [TEXT]          CSS font-family value for SVG text.
   --cols [INTEGER]              Pseudo-terminal column width for the captured
-                                command. Defaults from --width or 160 columns.
+                                command. Defaults from --width or 512 columns.
   --theme [dark|light]          SVG color theme (default: dark).
   --window                      Render with terminal-style window chrome and
                                 background.
@@ -210,7 +210,9 @@ def _output_format(output_format: str | None, output_path: Path) -> str:
 
 def _columns_from_width(width: int | None, font_size: int) -> int:
     if not width:
-        return 160
+        # Keep generated terminal art from wrapping before we can measure it.
+        # A wrapped PTY line cannot be reconstructed reliably after capture.
+        return 512
     return max(20, int(width / (font_size * 0.62)))
 
 
